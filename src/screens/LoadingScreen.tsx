@@ -196,23 +196,10 @@ const styles = StyleSheet.create({
   logoContainer: {
     marginBottom: 14,
   },
-  logoCircle: {
+  logoImage: {
     width: 76,
     height: 76,
     borderRadius: 22,
-    backgroundColor: '#111827',
-    borderWidth: 2,
-    borderColor: '#38bdf8',
-    justifyContent: 'center',
-    alignItems: 'center',
-    shadowColor: '#38bdf8',
-    shadowOffset: { width: 0, height: 6 },
-    shadowOpacity: 0.35,
-    shadowRadius: 12,
-    elevation: 8,
-  },
-  logoIcon: {
-    fontSize: 38,
   },
   appTitle: {
     fontSize: 26,
